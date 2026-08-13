@@ -3,18 +3,25 @@
   "owner": {
     "name": "Robb Kidd"
   },
+  "metadata": {
+    "description": "Robb's personal Claude Code plugins, plus a curated list of others he uses.",
+    "version": "0.1.0"
+  },
   "plugins": [
     {
       "name": "tts",
-      "source": "./plugins/tts"
+      "source": "./plugins/tts",
+      "version": "0.1.0"
     },
     {
       "name": "guard",
-      "source": "./plugins/guard"
+      "source": "./plugins/guard",
+      "version": "0.1.0"
     },
     {
       "name": "prose",
-      "source": "./plugins/prose"
+      "source": "./plugins/prose",
+      "version": "0.1.0"
     },
     {
       "name": "i-have-adhd",
@@ -26,8 +33,8 @@
     {
       "name": "learning-opportunities",
       "source": {
-        "source": "git",
-        "url": "https://github.com/DrCatHicks/learning-opportunities.git"
+        "source": "github",
+        "repo": "DrCatHicks/learning-opportunities"
       }
     },
     {
