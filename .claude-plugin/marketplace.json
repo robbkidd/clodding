@@ -1,0 +1,48 @@
+{
+  "name": "robbkidd-clodding",
+  "owner": {
+    "name": "Robb Kidd"
+  },
+  "plugins": [
+    {
+      "name": "tts",
+      "source": "./plugins/tts"
+    },
+    {
+      "name": "guard",
+      "source": "./plugins/guard"
+    },
+    {
+      "name": "prose",
+      "source": "./plugins/prose"
+    },
+    {
+      "name": "i-have-adhd",
+      "source": {
+        "source": "github",
+        "repo": "ayghri/i-have-adhd"
+      }
+    },
+    {
+      "name": "learning-opportunities",
+      "source": {
+        "source": "git",
+        "url": "https://github.com/DrCatHicks/learning-opportunities.git"
+      }
+    },
+    {
+      "name": "simple-english",
+      "source": {
+        "source": "github",
+        "repo": "AminBlg/SimpleEnglish"
+      }
+    },
+    {
+      "name": "claude-hud",
+      "source": {
+        "source": "github",
+        "repo": "jarrodwatts/claude-hud"
+      }
+    }
+  ]
+}

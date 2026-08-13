@@ -1,0 +1,8 @@
+{
+  "name": "tts",
+  "version": "0.1.0",
+  "description": "Spoken text-to-speech summaries after each response, with a toggle skill.",
+  "author": {
+    "name": "Robb Kidd"
+  }
+}
