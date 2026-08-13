@@ -1,3 +1,11 @@
 [tasks.test]
 description = "Run bats test suites for plugin hooks"
 run = "bats --pretty plugins/*/hooks/**/*.bats"
+
+[tasks.validate]
+description = "Validate marketplace and plugin manifests"
+run = "claude plugin validate ."
+
+[tasks.all]
+description = "Run tests and validate manifests"
+run = ["mise run test", "mise run validate"]
