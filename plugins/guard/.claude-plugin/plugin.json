@@ -1,6 +1,6 @@
 {
   "name": "guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PreToolUse guardrails: warns on find scope and off-branch edits.",
   "author": {
     "name": "Robb Kidd"

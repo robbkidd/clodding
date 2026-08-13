@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Robb's personal Claude Code plugins, plus a curated list of others he uses.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
@@ -16,7 +16,7 @@
     {
       "name": "guard",
       "source": "./plugins/guard",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "prose",
