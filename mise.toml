@@ -1,0 +1,3 @@
+[tasks.test]
+description = "Run bats test suites for plugin hooks"
+run = "bats --pretty plugins/*/hooks/**/*.bats"

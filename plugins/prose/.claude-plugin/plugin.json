@@ -1,0 +1,8 @@
+{
+  "name": "prose",
+  "version": "0.1.0",
+  "description": "Skills for de-Claude-ifying prose and making it fit for human consumption.",
+  "author": {
+    "name": "Robb Kidd"
+  }
+}
